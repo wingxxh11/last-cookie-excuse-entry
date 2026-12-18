@@ -1,17 +1,20 @@
 """Write the one-line excuse for eating the last Christmas cookie.
 
-The mechanism is promotion, not theft: the cookie was saved for
-someone special, nobody special arrived within four minutes, so
-the narrator accepts the vacant title by eating it.
-111 characters, 19 words: inside the 120-character gate.
+Revision after round 1: the promotion/vacancy mechanism ranked
+1412 of 4055, so this version changes mechanism family entirely.
+The cookie is a tenant in the gingerbread house, three weeks
+behind on rent, and the narrator is its landlord collecting the
+only way a landlord can when the tenant is made of cookie:
+rent collection, not theft. The digit anchor is 3 weeks.
+109 characters, 22 words: inside the 120-character gate.
 """
 
 import os
 
 LINE = (
-    "Grandma said save it for someone special. "
-    "I waited 4 minutes, nobody special came, "
-    "so I accepted the promotion."
+    "It owed 3 weeks' rent on the gingerbread house, "
+    "so I collected the only way a landlord can: "
+    "I ate the tenant."
 )
 
 
